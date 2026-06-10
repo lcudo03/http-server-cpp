@@ -1,0 +1,17 @@
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+cpp-http-server
+server
+*.o
+*.out
+*.exe
+
+.DS_Store
+.vscode/
+.idea/
